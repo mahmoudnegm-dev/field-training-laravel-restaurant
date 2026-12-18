@@ -1,7 +1,5 @@
-# Unit 21 — Restaurant Menu & Management Portal
-
-> **School Field Training project** - Grade 3, Semester 1 (Programming specialization).
-> Unit 21 - Restaurant menu and management portal, built with Laravel 12 and MySQL.
+# School Field Training project - Grade 3, Semester 1
+## Unit 21 - Restaurant Menu & Management Portal
 
 A Laravel application that gives a restaurant a public menu page and a private portal for managing the menu: categories, meals and prices.
 
@@ -54,7 +52,8 @@ Open `http://127.0.0.1:8000`.
 
 ### If migrations cannot run
 
-Import `database/restaurant_db.sql` (phpMyAdmin: Import, or `mysql -u root restaurant_db < database/restaurant_db.sql`). The file creates the database, all tables and the demo data, and it marks the migrations as already run, so `php artisan migrate` stays a no-op afterwards.
+Import `database/restaurant_db.sql` with phpMyAdmin, or run `mysql -u root < database/restaurant_db.sql`. The file creates the database, all tables and the demo data, and it marks the migrations as already run, so `php artisan migrate` stays a no-op afterwards.
+The SQL script drops and recreates the application tables. Do not import it into a database with data you need.
 
 ### Demo account
 
